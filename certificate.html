@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate - SkillSphere</title>
+  <meta name="description" content="View your course certificate">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <style>
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: white !important;
+      }
+      .certificate {
+        box-shadow: none !important;
+        border: 4px solid #6366f1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <span>SkillSphere</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="certificate.html" class="nav-link active">Certificates</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Certificate Container -->
+  <div class="certificate-container">
+    <div class="container">
+      <div id="certificate-container">
+        <!-- Certificate will be loaded dynamically -->
+        <div style="text-align: center; padding: 4rem 2rem;">
+          <div class="spinner" style="margin: 0 auto;"></div>
+          <p style="margin-top: 1rem;">Loading certificate...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Your Certificates Section -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <h2>Your <span class="text-gradient">Certificates</span></h2>
+        <p>All certificates you've earned through completing courses.</p>
+      </div>
+      
+      <div id="certificates-list" class="grid grid-2">
+        <!-- Certificates list will be loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer no-print">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <span>SkillSphere</span>
+          </a>
+          <p>Empowering learners worldwide with quality education.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="certificate.html">Certificates</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="courses.html">Web Development</a></li>
+            <li><a href="courses.html">Data Science</a></li>
+            <li><a href="courses.html">Mobile Development</a></li>
+            <li><a href="courses.html">Design</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 SkillSphere. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color: var(--danger-color);"></i> for learners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/certificate.js"></script>
+  <script>
+    // Load certificates list
+    document.addEventListener('DOMContentLoaded', function() {
+      loadCertificatesList();
+    });
+
+    function loadCertificatesList() {
+      const container = document.getElementById('certificates-list');
+      if (!container) return;
+      
+      const certificates = Storage.get('certificates', []);
+      const results = Storage.get('quizResults', {});
+      
+      if (certificates.length === 0) {
+        container.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 3rem;">
+            <i class="fas fa-certificate" style="font-size: 4rem; color: var(--text-tertiary); margin-bottom: 1rem;"></i>
+            <h3>No Certificates Yet</h3>
+            <p>Complete courses and pass quizzes to earn certificates!</p>
+            <a href="courses.html" class="btn btn-primary mt-3">Browse Courses</a>
+          </div>
+        `;
+        return;
+      }
+      
+      container.innerHTML = '';
+      
+      certificates.forEach(courseId => {
+        const course = getCourseById(courseId);
+        const result = results[courseId];
+        
+        if (course) {
+          container.innerHTML += `
+            <div class="card">
+              <div class="card-body" style="display: flex; align-items: center; gap: 1.5rem;">
+                <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">
+                  <i class="fas fa-certificate"></i>
+                </div>
+                <div style="flex: 1;">
+                  <h4>${course.title}</h4>
+                  <p class="mb-0" style="font-size: 0.875rem;">Score: ${result ? result.score + '%' : 'N/A'}</p>
+                </div>
+                <a href="certificate.html?course=${courseId}" class="btn btn-primary">View</a>
+              </div>
+            </div>
+          `;
+        }
+      });
+    }
+  </script>
+</body>
+</html>

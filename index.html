@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillSphere - Learn Without Limits</title>
+  <meta name="description" content="Master new skills with SkillSphere's comprehensive online learning platform">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <span>SkillSphere</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="certificate.html" class="nav-link">Certificates</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="courses.html" class="btn btn-primary">Get Started</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-shapes">
+      <div class="hero-shape hero-shape-1"></div>
+      <div class="hero-shape hero-shape-2"></div>
+      <div class="hero-shape hero-shape-3"></div>
+    </div>
+    
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title scroll-animate">
+          Learn Without
+          <span class="typing-effect">Limits</span>
+        </h1>
+        <p class="hero-subtitle scroll-animate delay-1">
+          Unlock your potential with expert-led courses in programming, design, data science, and more. Join thousands of learners transforming their careers.
+        </p>
+        <div class="hero-buttons scroll-animate delay-2">
+          <a href="courses.html" class="hero-btn hero-btn-primary">Explore Courses</a>
+          <a href="#features" class="hero-btn hero-btn-secondary">Learn More</a>
+        </div>
+        <div class="hero-stats scroll-animate delay-3">
+          <div class="hero-stat">
+            <div class="hero-stat-number counter" data-target="50">0</div>
+            <div class="hero-stat-label">Courses</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number counter" data-target="10000">0</div>
+            <div class="hero-stat-label">Students</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number counter" data-target="50">0</div>
+            <div class="hero-stat-label">Instructors</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number counter" data-target="98">0</div>
+            <div class="hero-stat-label">Satisfaction %</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-image scroll-animate delay-2">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=500&fit=crop" alt="Students learning">
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave Divider -->
+  <div class="wave">
+    <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+    </svg>
+  </div>
+
+  <!-- Features Section -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2>Why Choose <span class="text-gradient">SkillSphere?</span></h2>
+        <p>We provide the best learning experience with cutting-edge features designed to help you succeed.</p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card scroll-animate scroll-animate-scale delay-1">
+          <div class="feature-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <h3>Video Lessons</h3>
+          <p>High-quality video content from industry experts with lifetime access.</p>
+        </div>
+        
+        <div class="feature-card scroll-animate scroll-animate-scale delay-2">
+          <div class="feature-icon" style="background: var(--gradient-secondary);">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <h3>Certificates</h3>
+          <p>Earn recognized certificates upon course completion to showcase your skills.</p>
+        </div>
+        
+        <div class="feature-card scroll-animate scroll-animate-scale delay-3">
+          <div class="feature-icon" style="background: var(--gradient-success);">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Expert Instructors</h3>
+          <p>Learn from professionals with years of real-world experience.</p>
+        </div>
+        
+        <div class="feature-card scroll-animate scroll-animate-scale delay-4">
+          <div class="feature-icon" style="background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Learn Anywhere</h3>
+          <p>Access your courses on any device - desktop, tablet, or mobile.</p>
+        </div>
+        
+        <div class="feature-card scroll-animate scroll-animate-scale delay-5">
+          <div class="feature-icon" style="background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);">
+            <i class="fas fa-infinity"></i>
+          </div>
+          <h3>Lifetime Access</h3>
+          <p>Your courses are yours forever. Learn at your own pace, anytime.</p>
+        </div>
+        
+        <div class="feature-card scroll-animate scroll-animate-scale delay-6">
+          <div class="feature-icon" style="background: linear-gradient(135deg, #8b5cf6 0%, #d946ef 100%);">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h3>Community Support</h3>
+          <p>Join a community of learners and get help when you need it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Courses Section -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2>Popular <span class="text-gradient">Courses</span></h2>
+        <p>Start learning from our most popular courses chosen by thousands of students.</p>
+      </div>
+      
+      <div class="courses-grid" id="popular-courses">
+        <!-- Courses will be loaded dynamically -->
+      </div>
+      
+      <div class="text-center mt-5 scroll-animate">
+        <a href="courses.html" class="btn btn-lg btn-primary">View All Courses</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2>What Our <span class="text-gradient">Students Say</span></h2>
+        <p>Join thousands of satisfied learners who have transformed their careers.</p>
+      </div>
+      
+      <div class="grid grid-3">
+        <div class="card scroll-animate scroll-animate-left">
+          <div class="card-body">
+            <div class="d-flex align-center gap-2 mb-3">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Student" class="avatar">
+              <div>
+                <h4>Emily Johnson</h4>
+                <p class="mb-0" style="font-size: 0.875rem;">Web Developer</p>
+              </div>
+            </div>
+            <p>"SkillSphere helped me transition from a non-tech job to a full-stack developer in just 6 months. The courses are well-structured and easy to follow."</p>
+            <div style="color: #f59e0b;">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card scroll-animate">
+          <div class="card-body">
+            <div class="d-flex align-center gap-2 mb-3">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Student" class="avatar">
+              <div>
+                <h4>Michael Chen</h4>
+                <p class="mb-0" style="font-size: 0.875rem;">Data Scientist</p>
+              </div>
+            </div>
+            <p>"The Data Science course was incredible! I learned Python, machine learning, and now work as a Data Scientist at a top tech company."</p>
+            <div style="color: #f59e0b;">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card scroll-animate scroll-animate-right">
+          <div class="card-body">
+            <div class="d-flex align-center gap-2 mb-3">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Student" class="avatar">
+              <div>
+                <h4>Sarah Williams</h4>
+                <p class="mb-0" style="font-size: 0.875rem;">UX Designer</p>
+              </div>
+            </div>
+            <p>"The UI/UX design course exceeded my expectations. The instructor was knowledgeable and the projects were practical. Highly recommended!"</p>
+            <div style="color: #f59e0b;">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section" style="background: var(--gradient-hero); position: relative; overflow: hidden;">
+    <div class="hero-shapes">
+      <div class="hero-shape hero-shape-1" style="opacity: 0.3;"></div>
+      <div class="hero-shape hero-shape-2" style="opacity: 0.3;"></div>
+    </div>
+    <div class="container text-center" style="position: relative; z-index: 1;">
+      <h2 style="color: white; margin-bottom: 1rem;" class="scroll-animate">Ready to Start Learning?</h2>
+      <p style="color: rgba(255,255,255,0.9); font-size: 1.25rem; margin-bottom: 2rem;" class="scroll-animate delay-1">
+        Join thousands of learners and transform your career today.
+      </p>
+      <div class="scroll-animate delay-2" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="courses.html" class="hero-btn hero-btn-primary">Get Started Free</a>
+        <a href="dashboard.html" class="hero-btn hero-btn-secondary">View Dashboard</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <span>SkillSphere</span>
+          </a>
+          <p>Empowering learners worldwide with quality education and professional development opportunities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="certificate.html">Certificates</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="courses.html?category=web-development">Web Development</a></li>
+            <li><a href="courses.html?category=data-science">Data Science</a></li>
+            <li><a href="courses.html?category=mobile-development">Mobile Development</a></li>
+            <li><a href="courses.html?category=design">Design</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 SkillSphere. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color: var(--danger-color);"></i> for learners everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Load popular courses
+    document.addEventListener('DOMContentLoaded', function() {
+      const container = document.getElementById('popular-courses');
+      if (container && window.SkillSphere) {
+        const courses = window.SkillSphere.coursesData.slice(0, 6);
+        
+        courses.forEach((course, index) => {
+          const delay = (index + 1) * 0.1;
+          container.innerHTML += `
+            <div class="course-card scroll-animate scroll-animate-scale" style="transition-delay: ${delay}s;">
+              <div class="course-card-image">
+                <img src="${course.image}" alt="${course.title}" loading="lazy">
+                <span class="course-card-badge badge badge-${course.level === 'Beginner' ? 'success' : course.level === 'Intermediate' ? 'warning' : 'danger'}">${course.level}</span>
+              </div>
+              <div class="course-card-content">
+                <h3 class="course-card-title">${course.title}</h3>
+                <p class="course-card-description">${course.description.substring(0, 80)}...</p>
+                <div class="course-card-meta">
+                  <div class="course-card-rating">
+                    <i class="fas fa-star"></i>
+                    <span>${course.rating}</span>
+                  </div>
+                  <div class="course-card-price">$${course.price}</div>
+                </div>
+                <div style="margin-top: 1rem;">
+                  <a href="course-detail.html?id=${course.id}" class="btn btn-primary btn-sm w-100">View Details</a>
+                </div>
+              </div>
+            </div>
+          `;
+        });
+      }
+    });
+  </script>
+</body>
+</html>

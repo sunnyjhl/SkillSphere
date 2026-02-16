@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details - SkillSphere</title>
+  <meta name="description" content="Learn more about this course">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <span>SkillSphere</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="certificate.html" class="nav-link">Certificates</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="dashboard.html" class="btn btn-primary">My Learning</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Course Detail Hero -->
+  <section class="course-detail-hero">
+    <div class="container">
+      <div class="course-detail-grid">
+        <div class="course-detail-content">
+          <h1 id="course-title" class="scroll-animate">Loading...</h1>
+          <p id="course-description" class="scroll-animate delay-1">Loading course details...</p>
+          
+          <div class="course-detail-meta scroll-animate delay-2">
+            <div class="course-detail-meta-item">
+              <i class="fas fa-star" style="color: #f59e0b;"></i>
+              <span id="course-rating">0</span>
+            </div>
+            <div class="course-detail-meta-item">
+              <i class="fas fa-user"></i>
+              <span id="course-students">0</span>
+            </div>
+            <div class="course-detail-meta-item">
+              <i class="fas fa-clock"></i>
+              <span id="course-duration">0</span>
+            </div>
+            <div class="course-detail-meta-item">
+              <i class="fas fa-signal"></i>
+              <span id="course-level">0</span>
+            </div>
+            <div class="course-detail-meta-item">
+              <i class="fas fa-play-circle"></i>
+              <span id="course-lessons">0</span>
+            </div>
+          </div>
+          
+          <div class="d-flex align-center gap-2 scroll-animate delay-3">
+            <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="Instructor" class="avatar">
+            <span>by <strong id="course-instructor">Instructor</strong></span>
+          </div>
+        </div>
+        
+        <div class="course-detail-sidebar scroll-animate delay-2">
+          <div class="course-enroll-card">
+            <img id="sidebar-image" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=250&fit=crop" alt="Course" style="border-radius: var(--radius-lg); margin-bottom: 1.5rem; width: 100%;">
+            
+            <div class="course-price" id="sidebar-price">$0</div>
+            
+            <a href="#" id="enroll-btn" class="btn btn-primary btn-lg w-100 mb-3">Enroll Now</a>
+            
+            <div class="course-includes">
+              <h4>This course includes:</h4>
+              <ul>
+                <li><i class="fas fa-play-circle"></i> <span id="sidebar-lessons">0 lessons</span></li>
+                <li><i class="fas fa-clock"></i> <span id="sidebar-duration">0 hours</span> of content</li>
+                <li><i class="fas fa-certificate"></i> Certificate of completion</li>
+                <li><i class="fas fa-infinity"></i> Lifetime access</li>
+                <li><i class="fas fa-mobile-alt"></i> Access on mobile</li>
+              </ul>
+            </div>
+            
+            <div style="text-align: center; padding-top: 1rem; border-top: 1px solid var(--border-color);">
+              <span style="font-size: 0.875rem; color: var(--text-tertiary);">Level: <strong id="sidebar-level" style="color: var(--text-primary);">Beginner</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Course Content -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2">
+        <!-- What You'll Learn -->
+        <div class="card scroll-animate">
+          <div class="card-body">
+            <h3 class="mb-3"><i class="fas fa-check-circle" style="color: var(--success-color);"></i> What You'll Learn</h3>
+            <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i> Master core concepts</li>
+              <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i> Build real-world projects</li>
+              <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i> Best practices & patterns</li>
+              <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i> Problem-solving skills</li>
+              <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i> Industry standards</li>
+              <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i> Portfolio building</li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Requirements -->
+        <div class="card scroll-animate delay-1">
+          <div class="card-body">
+            <h3 class="mb-3"><i class="fas fa-info-circle" style="color: var(--info-color);"></i> Requirements</h3>
+            <ul style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <li><i class="fas fa-circle" style="font-size: 0.5rem; color: var(--text-tertiary); margin-right: 0.75rem;"></i> Basic computer skills</li>
+              <li><i class="fas fa-circle" style="font-size: 0.5rem; color: var(--text-tertiary); margin-right: 0.75rem;"></i> Eagerness to learn</li>
+              <li><i class="fas fa-circle" style="font-size: 0.5rem; color: var(--text-tertiary); margin-right: 0.75rem;"></i> No prior experience needed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Curriculum -->
+      <div class="curriculum-section scroll-animate" style="margin-top: 3rem;">
+        <h2 class="mb-4">Course Curriculum</h2>
+        <div id="curriculum-container">
+          <!-- Curriculum will be loaded dynamically -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instructor Section -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="card scroll-animate">
+        <div class="card-body" style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;">
+          <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="Instructor" class="avatar-xl">
+          <div style="flex: 1;">
+            <h3>About the Instructor</h3>
+            <p style="margin-bottom: 0.5rem;"><strong id="instructor-name">Expert Instructor</strong></p>
+            <p>Senior Developer with 10+ years of industry experience. Passionate about teaching and helping students achieve their goals.</p>
+            <div class="d-flex gap-3 mt-3" style="color: var(--text-secondary);">
+              <span><i class="fas fa-star" style="color: #f59e0b;"></i> 4.9 Rating</span>
+              <span><i class="fas fa-user"></i> 10,000+ Students</span>
+              <span><i class="fas fa-play-circle"></i> 5 Courses</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Courses -->
+  <section class="section">
+    <div class="container">
+      <h2 class="mb-4">Related Courses</h2>
+      <div class="courses-grid" id="related-courses">
+        <!-- Related courses will be loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <span>SkillSphere</span>
+          </a>
+          <p>Empowering learners worldwide with quality education and professional development opportunities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="certificate.html">Certificates</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="courses.html?category=web-development">Web Development</a></li>
+            <li><a href="courses.html?category=data-science">Data Science</a></li>
+            <li><a href="courses.html?category=mobile-development">Mobile Development</a></li>
+            <li><a href="courses.html?category=design">Design</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 SkillSphere. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color: var(--danger-color);"></i> for learners everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/course-detail.js"></script>
+  <script>
+    // Load related courses
+    document.addEventListener('DOMContentLoaded', function() {
+      const container = document.getElementById('related-courses');
+      if (container && window.SkillSphere) {
+        const courses = window.SkillSphere.coursesData.slice(0, 3);
+        
+        courses.forEach((course, index) => {
+          const delay = (index + 1) * 0.1;
+          container.innerHTML += `
+            <div class="course-card scroll-animate scroll-animate-scale" style="transition-delay: ${delay}s;">
+              <div class="course-card-image">
+                <img src="${course.image}" alt="${course.title}" loading="lazy">
+              </div>
+              <div class="course-card-content">
+                <h3 class="course-card-title">${course.title}</h3>
+                <div class="course-card-meta">
+                  <div class="course-card-rating">
+                    <i class="fas fa-star"></i>
+                    <span>${course.rating}</span>
+                  </div>
+                  <div class="course-card-price">$${course.price}</div>
+                </div>
+                <div style="margin-top: 1rem;">
+                  <a href="course-detail.html?id=${course.id}" class="btn btn-primary btn-sm w-100">View Details</a>
+                </div>
+              </div>
+            </div>
+          `;
+        });
+      }
+    });
+  </script>
+</body>
+</html>

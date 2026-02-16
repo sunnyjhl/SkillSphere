@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses - SkillSphere</title>
+  <meta name="description" content="Browse our comprehensive course catalog">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <span>SkillSphere</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link active">Courses</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="certificate.html" class="nav-link">Certificates</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="dashboard.html" class="btn btn-primary">My Learning</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="section" style="background: var(--bg-secondary); padding-top: 120px;">
+    <div class="container">
+      <div class="section-header">
+        <h1 class="scroll-animate">Explore Our <span class="text-gradient">Courses</span></h1>
+        <p class="scroll-animate delay-1">Choose from our wide range of courses designed to help you master new skills and advance your career.</p>
+      </div>
+      
+      <!-- Filter Bar -->
+      <div class="filter-bar scroll-animate delay-2">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="web-development">Web Development</button>
+          <button class="filter-btn" data-category="data-science">Data Science</button>
+          <button class="filter-btn" data-category="mobile-development">Mobile</button>
+          <button class="filter-btn" data-category="design">Design</button>
+          <button class="filter-btn" data-category="business">Business</button>
+        </div>
+        
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="search-input" placeholder="Search courses...">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="courses-grid" id="courses-grid">
+        <!-- Courses will be loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="grid grid-4">
+        <div class="stats-card scroll-animate">
+          <div class="stats-card-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <div class="stats-card-number counter" data-target="50">0</div>
+          <div class="stats-card-label">Online Courses</div>
+        </div>
+        
+        <div class="stats-card scroll-animate delay-1">
+          <div class="stats-card-icon">
+            <i class="fas fa-user-graduate"></i>
+          </div>
+          <div class="stats-card-number counter" data-target="10000">0</div>
+          <div class="stats-card-label">Students Enrolled</div>
+        </div>
+        
+        <div class="stats-card scroll-animate delay-2">
+          <div class="stats-card-icon">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <div class="stats-card-number counter" data-target="5000">0</div>
+          <div class="stats-card-label">Certificates Issued</div>
+        </div>
+        
+        <div class="stats-card scroll-animate delay-3">
+          <div class="stats-card-icon">
+            <i class="fas fa-star"></i>
+          </div>
+          <div class="stats-card-number counter" data-target="98">0</div>
+          <div class="stats-card-label">Satisfaction Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <span>SkillSphere</span>
+          </a>
+          <p>Empowering learners worldwide with quality education and professional development opportunities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="certificate.html">Certificates</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="courses.html?category=web-development">Web Development</a></li>
+            <li><a href="courses.html?category=data-science">Data Science</a></li>
+            <li><a href="courses.html?category=mobile-development">Mobile Development</a></li>
+            <li><a href="courses.html?category=design">Design</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 SkillSphere. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color: var(--danger-color);"></i> for learners everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>

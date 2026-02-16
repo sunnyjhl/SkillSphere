@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - SkillSphere</title>
+  <meta name="description" content="Track your learning progress">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <span>SkillSphere</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="certificate.html" class="nav-link">Certificates</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="courses.html" class="btn btn-primary">Browse Courses</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dashboard Header -->
+  <section class="dashboard-header">
+    <div class="container">
+      <div class="d-flex justify-between align-center" style="flex-wrap: wrap; gap: 1rem;">
+        <div class="dashboard-welcome">
+          <h1 class="scroll-animate">Welcome back, <span id="welcome-name">Student</span>!</h1>
+          <p class="scroll-animate delay-1" id="current-date">Loading...</p>
+        </div>
+        <div class="scroll-animate delay-2">
+          <a href="courses.html" class="btn btn-primary"><i class="fas fa-plus"></i> Browse Courses</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard Content -->
+  <section class="section" style="margin-top: -2rem;">
+    <div class="container">
+      <!-- Stats Cards -->
+      <div class="dashboard-grid">
+        <div class="stats-card scroll-animate">
+          <div class="stats-card-icon">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <div class="stats-card-number"><span id="enrolled-courses-count">0</span></div>
+          <div class="stats-card-label">Enrolled Courses</div>
+        </div>
+        
+        <div class="stats-card scroll-animate delay-1">
+          <div class="stats-card-icon" style="background: rgba(16, 185, 129, 0.1); color: var(--success-color);">
+            <i class="fas fa-check-circle"></i>
+          </div>
+          <div class="stats-card-number"><span id="completed-courses-count">0</span></div>
+          <div class="stats-card-label">Completed</div>
+        </div>
+        
+        <div class="stats-card scroll-animate delay-2">
+          <div class="stats-card-icon" style="background: rgba(245, 158, 11, 0.1); color: var(--warning-color);">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <div class="stats-card-number"><span id="certificates-count">0</span></div>
+          <div class="stats-card-label">Certificates</div>
+        </div>
+        
+        <div class="stats-card scroll-animate delay-3">
+          <div class="stats-card-icon" style="background: rgba(6, 182, 212, 0.1); color: var(--info-color);">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="stats-card-number"><span id="learning-hours-count">0</span></div>
+          <div class="stats-card-label">Learning Hours</div>
+        </div>
+      </div>
+      
+      <!-- Progress Overview -->
+      <div class="dashboard-stats" style="margin-top: 2rem;">
+        <div class="dashboard-chart scroll-animate">
+          <div class="d-flex justify-between align-center mb-3">
+            <h3>Course Progress</h3>
+            <span id="average-progress" style="font-weight: 700; color: var(--primary-color);">0%</span>
+          </div>
+          <div style="height: 300px;">
+            <canvas id="progress-chart"></canvas>
+          </div>
+        </div>
+        
+        <div class="dashboard-sidebar">
+          <!-- Recent Activity -->
+          <div class="dashboard-activity scroll-animate delay-1">
+            <h3 class="mb-3">Recent Activity</h3>
+            <div id="recent-activity">
+              <!-- Activity will be loaded dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Enrolled Courses -->
+      <div class="card scroll-animate" style="margin-top: 2rem;">
+        <div class="card-body">
+          <div class="d-flex justify-between align-center mb-3">
+            <h3>My Courses</h3>
+            <a href="courses.html" class="btn btn-sm btn-secondary">Browse More</a>
+          </div>
+          <div id="enrolled-courses-list">
+            <!-- Enrolled courses will be loaded dynamically -->
+          </div>
+        </div>
+      </div>
+      
+      <!-- Achievements -->
+      <div class="card scroll-animate" style="margin-top: 2rem;">
+        <div class="card-body">
+          <h3 class="mb-3">Achievements</h3>
+          <div id="achievements-container" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem;">
+            <!-- Achievements will be loaded dynamically -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <span>SkillSphere</span>
+          </a>
+          <p>Empowering learners worldwide with quality education and professional development opportunities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="certificate.html">Certificates</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="courses.html?category=web-development">Web Development</a></li>
+            <li><a href="courses.html?category=data-science">Data Science</a></li>
+            <li><a href="courses.html?category=mobile-development">Mobile Development</a></li>
+            <li><a href="courses.html?category=design">Design</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 SkillSphere. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color: var(--danger-color);"></i> for learners everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div id="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
